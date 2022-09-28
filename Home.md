@@ -14,21 +14,21 @@
 <img src="http://assets.processon.com/chart_image/633412e2f346fb337703c003.png" height = "280" style="background-color:#FFFFFF;" align=center />
 
 ## Developers
-<img src="https://user-images.githubusercontent.com/27744565/192089550-a3b8eb4c-d681-4787-a392-2f2fa152ed58.jpg" height = "200" alt="Merky" align=center />
-
-###  
+![](https://avatars.githubusercontent.com/u/27744565?s=100&v=4)
 > Merky Gao
 > 
 > Chief architect, UI design and prototyping
 
 
-![tiansuo](https://user-images.githubusercontent.com/27744565/192089367-4bded93a-f64c-4d94-b34a-097af1dbdea4.png)
+
+
+![](https://avatars.githubusercontent.com/u/75736278?s=100&v=4)
 > Nicolas Zhang
 >
 > Front-end and back-end coding
 
 
-
+![](https://avatars.githubusercontent.com/u/74605895?v=4&s=100)
 > Lao-ye-zi
 >
 > UI implementation
@@ -37,5 +37,5 @@
 
 >Oliver-242
 >
->Fish touching
+> Project planning, UML-graph and Gantt chart implementation
 
