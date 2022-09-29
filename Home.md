@@ -12,7 +12,7 @@
 | 20220929 | Merged #3 for Calc-Page by Nico.                             |
 
 ## Database E-R Graph
-<img src="http://assets.processon.com/chart_image/633412e2f346fb337703c003.png" height = "280" style="background-color:#FFFFFF;" align=center />
+<img src="http://assets.processon.com/chart_image/633412e2f346fb337703c003.png" height = "360" style="background-color:#FFFFFF;" align=center />
 
 ## Developers
 ![](https://avatars.githubusercontent.com/u/27744565?s=100&v=4)
