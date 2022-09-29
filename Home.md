@@ -9,6 +9,7 @@
 | 20220920 | Topic determined. TS was selected.                           |
 | 20220920 | First commit. Nicolas created Weixin Miniprogram with cloud dev. |
 | 20220927 | Nicolas use JS instead of TS.                                |
+| 20220929 | Merged #3 for Calc-Page.                                     |
 
 ## Database E-R Graph
 <img src="http://assets.processon.com/chart_image/633412e2f346fb337703c003.png" height = "280" style="background-color:#FFFFFF;" align=center />
