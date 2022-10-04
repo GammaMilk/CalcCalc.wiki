@@ -15,6 +15,10 @@
 ![算了个算](https://user-images.githubusercontent.com/27744565/193436580-3dda066a-7c49-4b69-a3ee-eef3b0234961.jpg)
 
 
+## Gantt chart
+![QQ图片20221004122030](https://user-images.githubusercontent.com/27744565/193733645-866dbd66-b11a-4f7b-a6a0-dfe5d1f2bd99.png)
+
+
 ## Database E-R Graph
 <img src="http://assets.processon.com/chart_image/633412e2f346fb337703c003.png" height = "360" style="background-color:#FFFFFF;" align=center />
 
