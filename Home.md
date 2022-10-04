@@ -4,7 +4,9 @@
 
 ## Gantt-chart [Here](Gantt-chart)
 
-## Prototype [Here](https://modao.cc/app/fYfLBh0jrj6bbo7HRjMet)
+## Prototype [Here](https://user-images.githubusercontent.com/74057449/193775169-529171b0-565a-4041-ba69-402228d67e83.png)
+
+## UML [Here]()
 
 
 ## Timeline
