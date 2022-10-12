@@ -10,6 +10,21 @@
 
 
 
+- [x] Cloud function init
+- [x] Main Framwork
+- [x] Calc page
+- [x] Settings page
+- [ ] Database
+- [x] Prototype
+- [x] UI design
+- [ ] Final UI checkout
+- [ ] Rank
+- [x] Problem generate
+- [ ] Difficulty selection
+- [ ] BVIP
+- [ ] Avatar changing
+- [ ] -reserved
+
 ## Timeline
 
 | Time     | Description                                                  |
