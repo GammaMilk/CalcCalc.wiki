@@ -66,5 +66,5 @@
 ![](https://avatars.githubusercontent.com/u/74057449?v=4&s=100)
 >Oliver-242
 >
-> Project planning, UML-graph and Gantt chart implementation
+> Project planning, UML-graph and Gantt chart implementation, back-end coding
 
