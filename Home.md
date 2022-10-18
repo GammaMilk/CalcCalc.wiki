@@ -63,7 +63,7 @@
 > UI implementation
 
 
-![](https://user-images.githubusercontent.com/74057449/196327690-0a325aac-e161-46f5-b0cb-b945a7014682.jpg)
+![](https://avatars.githubusercontent.com/u/74057449/?v=4&s=100)
 >Oliver-242
 >
 > Project planning, UML-graph and Gantt chart implementation
