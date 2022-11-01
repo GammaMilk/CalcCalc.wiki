@@ -1,1 +1,1 @@
-![QQ图片20221004122030](https://user-images.githubusercontent.com/27744565/193733645-866dbd66-b11a-4f7b-a6a0-dfe5d1f2bd99.png)
+[calc项目计划甘特图.pdf](https://github.com/GammaMilk/CalcCalc/files/9909304/calc.pdf)
